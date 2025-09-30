@@ -1,0 +1,36 @@
+# Arquivos de Cache e Bytecode do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pastas de ambiente virtual (ex: venv, env)
+.venv
+venv/
+venv.bak/
+env/
+ENV/
+
+# Arquivos de configuração de editores e IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Arquivos de pacotes e distribuição
+dist/
+build/
+eggs/
+*.egg-info/
+*.egg
+
+# Arquivos de segredos e variáveis de ambiente
+# NUNCA envie seus segredos para o repositório!
+.env
+*.env
+
+# Arquivos de testes e relatórios de cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
